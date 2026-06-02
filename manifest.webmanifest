@@ -1,0 +1,15 @@
+{
+  "name": "TOEIC 60日 Reading Sprint",
+  "short_name": "TOEIC60",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fbfaf8",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
